@@ -1,15 +1,18 @@
 使用该rpc框架
 1. 引入依赖
-`<dependency>
+`
+<dependency>
 
     <groupId>com.dot</groupId>
 
     <artifactId>dot-base</artifactId>
 
     <version>1.0</version>
-</dependency>`
+</dependency>
+`
 2. 加入仓库地址
-`<repositories>
+`
+<repositories>
 
     <repository>
 
@@ -29,4 +32,5 @@
 
     </repository>
 
-</repositories>`
+</repositories>
+`
